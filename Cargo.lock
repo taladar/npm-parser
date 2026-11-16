@@ -91,7 +91,7 @@ dependencies = [
 
 [[package]]
 name = "npm-parser"
-version = "0.4.3"
+version = "0.4.4"
 dependencies = [
  "pretty_assertions",
  "serde",
