@@ -12,6 +12,8 @@ repository = "https://github.com/taladar/npm-parser"
 categories = ["parser-implementations"]
 keywords = ["npm", "npm-outdated", "npm-audit", "javascript", "nodejs"]
 
+publish = true
+
 exclude = [".env", "tarpaulin-report.html", "tarpaulin-report.json"]
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
